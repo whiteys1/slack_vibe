@@ -1,0 +1,78 @@
+:root {
+  /* Slack 컬러 시스템 */
+  --slack-aubergine: #4A154B;
+  --slack-aubergine-dark: #350d36;
+  --slack-aubergine-light: #5b2c5c;
+  --slack-sidebar-bg: #3F0E40;
+  --slack-sidebar-hover: #350d36;
+  --slack-sidebar-active: #1164A3;
+  --slack-sidebar-text: #cfcdd0;
+  --slack-sidebar-text-bright: #ffffff;
+  --slack-channel-header: #ffffff;
+  --slack-main-bg: #ffffff;
+  --slack-message-hover: #f8f8f8;
+  --slack-border: #e1e1e1;
+  --slack-text-primary: #1d1c1d;
+  --slack-text-secondary: #616061;
+  --slack-text-muted: #868686;
+  --slack-link: #1264a3;
+  --slack-green: #2bac76;
+  --slack-yellow: #e8a820;
+  --slack-red: #e01e5a;
+  --slack-input-bg: #ffffff;
+  --slack-input-border: #868686;
+  --slack-blue-btn: #007a5a;
+  --slack-top-nav: #350d36;
+  
+  --font-primary: 'Lato', 'Noto Sans KR', -apple-system, sans-serif;
+  --font-display: 'Lato', 'Noto Sans KR', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  color: var(--slack-text-primary);
+  background: var(--slack-main-bg);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#root {
+  height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+input, textarea, button {
+  font-family: var(--font-primary);
+}
+
+a {
+  color: var(--slack-link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
